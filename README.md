@@ -66,7 +66,7 @@ Service maps take a step back and show the bigger picture. They use trace data t
 
 Together, these three components give teams clear visibility into both individual requests and the system as a whole. They play a pivotal role in faster and more effective troubleshooting.         &#x20;
 
-<figure><img src=".gitbook/assets/d1.png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/d1.png" alt="Illustration showing a user request flowing through multiple services, with each service represented by a span and the entire path forming a trace, alongside a service map showing how services are connected."><figcaption><p><em>Trace journey, spans steps, service maps connections.</em></p></figcaption></figure>
 
 ***
 
